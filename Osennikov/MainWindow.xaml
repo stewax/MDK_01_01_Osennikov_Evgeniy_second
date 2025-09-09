@@ -6,7 +6,13 @@
         xmlns:local="clr-namespace:Osennikov"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        
+    <Grid Margin="0,3,0,-3">
+        <Label Content="" x:Name="Rezult" HorizontalAlignment="Center" Margin="0,254,0,0" VerticalAlignment="Top" Height="64" Width="230"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="144,254,0,0" VerticalAlignment="Top" Height="29" Width="73" Click="Button_Click"/>
+        <TextBox HorizontalAlignment="Left" x:Name="varX" Margin="144,63,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Height="24"/>
+        <TextBox HorizontalAlignment="Left" x:Name="varY" Margin="144,113,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Height="24"/>
+        <Label Content="X" HorizontalAlignment="Left" Margin="144,42,0,0" VerticalAlignment="Top"/>
+        <Label Content="Y" HorizontalAlignment="Left" Margin="144,87,0,0" VerticalAlignment="Top"/>
+
     </Grid>
 </Window>

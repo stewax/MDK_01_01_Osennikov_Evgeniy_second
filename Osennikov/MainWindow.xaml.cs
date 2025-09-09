@@ -24,5 +24,15 @@ namespace Osennikov
         {
             InitializeComponent();
         }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            double x = double.Parse(varX.Text);
+            double y = double.Parse(varY.Text);
+
+            double rez = Math.Exp(x)-((y*y+12*x*y-3*x*x)/(18*y-1));
+            Rezult.Content = rez;
+        }
+
     }
 }
